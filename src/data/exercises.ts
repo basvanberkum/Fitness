@@ -103,7 +103,7 @@ export const EXERCISES: Exercise[] = [
     id: 'dips',
     name: 'Dips',
     category: 'push',
-    muscles: { triceps: 1, chest: 0.5, shoulders: 0.3 },
+    muscles: { triceps: 1, chest: 0.75, shoulders: 0.3 },
     aliases: ['dips', 'triceps dips', 'borst dips'],
   },
   {
@@ -298,7 +298,7 @@ export const EXERCISES: Exercise[] = [
     id: 'standing-lat-pushdown',
     name: 'Standing Lat Pushdown',
     category: 'pull',
-    muscles: { back: 1, triceps: 0.3 },
+    muscles: { back: 1, triceps: 0.33 },
     aliases: ['standing lat pushdown', 'standing lat push down', 'straight arm pulldown', 'straight arm pull down'],
   },
   {
@@ -306,7 +306,7 @@ export const EXERCISES: Exercise[] = [
     id: 'home-standing-lat-pushdown',
     name: 'Home Standing Lat Pushdown',
     category: 'pull',
-    muscles: { back: 1, triceps: 0.3 },
+    muscles: { back: 1, triceps: 0.33 },
     aliases: ['home standing lat pushdown', 'home standing lat push down', 'home straight arm pulldown'],
   },
   {
