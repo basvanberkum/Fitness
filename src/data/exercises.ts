@@ -540,6 +540,15 @@ export const EXERCISES: Exercise[] = [
     aliases: ['romanian deadlift', 'rdl', 'gestrekte deadlift', 'romeinse deadlift', 'straight leg deadlifts'],
   },
   {
+    // Hexbar/trapbar: rechtop staand met de stang naast het lichaam, dus meer knie-buiging
+    // en quads dan een gewone deadlift. Traps vallen in deze app onder 'back' (net als Shrugs).
+    id: 'hexbar-deadlift',
+    name: 'Hexbar Deadlift',
+    category: 'legs',
+    muscles: { quads: 1, glutes: 0.7, hamstrings: 0.5, back: 0.25 },
+    aliases: ['hexbar deadlift', 'hex bar deadlift', 'hexbar', 'trapbar deadlift', 'trap bar deadlift', 'trapbar'],
+  },
+  {
     id: 'leg-curl',
     name: 'Leg Curls',
     category: 'legs',
