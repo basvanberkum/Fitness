@@ -292,6 +292,23 @@ export const EXERCISES: Exercise[] = [
     ],
   },
   {
+    // Pulldown met een V-handle (smalle, neutrale greep): zelfde spiergroepen als de
+    // gewone Home Pull Down, maar apart bijgehouden omdat de greep het gewicht beïnvloedt.
+    id: 'home-v-handle-pulldown',
+    name: 'Home V-Handle Pull Down',
+    category: 'pull',
+    muscles: { back: 1, biceps: 0.4 },
+    aliases: [
+      'home v-handle pull down',
+      'home v handle pull down',
+      'home v-handle pulldown',
+      'v-handle home pull down',
+      'home v-bar pull down',
+      'home v bar pull down',
+      'v-bar home pull down',
+    ],
+  },
+  {
     // Ondanks "push" in de naam een pull-oefening: gestrekte armen naar beneden trekken
     // (straight-arm pulldown), vooral latissimus, met wat triceps-inzet (lange kop helpt de
     // arm naar beneden te trekken) en zonder noemenswaardige biceps-inzet.
