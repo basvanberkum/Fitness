@@ -48,6 +48,10 @@ export interface Exercise {
   cardioIntensity?: CardioIntensity
 }
 
+// Indirecte hamstrings/core bij squats, lunges en pull-/chin-ups (dec 2026): bewust laag.
+// Onderzoek (o.a. Kubo e.a. 2019) vond geen meetbare hamstringgroei door squats; lunges en
+// split squats activeren de hamstrings wat meer dan gewone squats. Core-activatie bij deze
+// oefeningen is volgens EMG-studies bescheiden. De getallen zijn een inschatting, geen meting.
 export const EXERCISES: Exercise[] = [
   // ---------- PUSH ----------
   {
@@ -254,14 +258,14 @@ export const EXERCISES: Exercise[] = [
     id: 'pull-up',
     name: 'Pull Up',
     category: 'pull',
-    muscles: { back: 1, biceps: 0.5 },
+    muscles: { back: 1, biceps: 0.5, core: 0.25 },
     aliases: ['pull-ups', 'pull ups', 'optrekken', 'optrekoefening', 'dead hang', 'ring pull up', 'muscle up poging'],
   },
   {
     id: 'chin-up',
     name: 'Chin Up',
     category: 'pull',
-    muscles: { back: 1, biceps: 0.6 },
+    muscles: { back: 1, biceps: 0.6, core: 0.25 },
     aliases: ['chin-ups', 'chin ups', 'optrekken onderhandse grip'],
   },
   {
@@ -518,14 +522,14 @@ export const EXERCISES: Exercise[] = [
     id: 'squat',
     name: 'Squat',
     category: 'legs',
-    muscles: { quads: 1, glutes: 0.6 },
+    muscles: { quads: 1, glutes: 0.6, hamstrings: 0.15, core: 0.2 },
     aliases: ['squat', 'squats', 'kniebuiging', 'back squat', 'sissy squat'],
   },
   {
     id: 'front-squat',
     name: 'Front Squat',
     category: 'legs',
-    muscles: { quads: 1, glutes: 0.4 },
+    muscles: { quads: 1, glutes: 0.4, hamstrings: 0.1, core: 0.25 },
     aliases: ['front squat'],
   },
   {
@@ -539,14 +543,14 @@ export const EXERCISES: Exercise[] = [
     id: 'lunges',
     name: 'Lunges',
     category: 'legs',
-    muscles: { quads: 1, glutes: 0.6 },
+    muscles: { quads: 1, glutes: 0.6, hamstrings: 0.3, core: 0.15 },
     aliases: ['lunges', 'uitvalspas', 'lunge'],
   },
   {
     id: 'bulgarian-split-squat',
     name: 'Bulgarian Split Lunges',
     category: 'legs',
-    muscles: { quads: 1, glutes: 0.6 },
+    muscles: { quads: 1, glutes: 0.6, hamstrings: 0.3, core: 0.15 },
     aliases: ['bulgarian split squat', 'bulgaarse split squat', 'split squat', 'bulgarian split lunges'],
   },
   {
@@ -624,7 +628,7 @@ export const EXERCISES: Exercise[] = [
     id: 'goblet-squat',
     name: 'Goblet Squat',
     category: 'legs',
-    muscles: { quads: 1, glutes: 0.4 },
+    muscles: { quads: 1, glutes: 0.4, hamstrings: 0.15, core: 0.25 },
     aliases: ['goblet squat'],
   },
 
