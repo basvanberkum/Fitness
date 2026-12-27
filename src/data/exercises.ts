@@ -335,7 +335,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Barbell Row',
     category: 'pull',
     muscles: { back: 1, biceps: 0.4 },
-    aliases: ['rij halterstang', 'bent over row', 'gebogen roeien', 'barbell row', 'chest supported row (traps)'],
+    aliases: ['rij halterstang', 'bent over row', 'gebogen roeien', 'barbell row'],
   },
   {
     id: 'dumbbell-row',
@@ -387,6 +387,21 @@ export const EXERCISES: Exercise[] = [
     category: 'pull',
     muscles: { back: 1, biceps: 0.3 },
     aliases: ['t-bar row', 't bar row'],
+  },
+  {
+    // Liggend op een schuine bank: vooral bovenrug, wat lats (beide vallen in deze app
+    // onder 'back') en heel licht biceps.
+    id: 'chest-supported-row',
+    name: 'Chest Supported Row',
+    category: 'pull',
+    muscles: { back: 1, biceps: 0.15 },
+    aliases: [
+      'chest supported row',
+      'chest supported rows',
+      'chest supported row (traps)',
+      'chest supported dumbbell row',
+      'incline bench row',
+    ],
   },
   {
     id: 'pullover',
