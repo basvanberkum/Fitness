@@ -576,6 +576,22 @@ export const EXERCISES: Exercise[] = [
     aliases: ['romanian deadlift', 'rdl', 'gestrekte deadlift', 'romeinse deadlift', 'straight leg deadlifts'],
   },
   {
+    // Zelfde spierverdeling als de gewone RDL, maar apart bijgehouden omdat de gewichten
+    // met dumbbells niet vergelijkbaar zijn met een stang.
+    id: 'dumbbell-rdl',
+    name: 'Dumbbell RDL',
+    category: 'legs',
+    muscles: { hamstrings: 1, glutes: 0.6 },
+    aliases: [
+      'dumbbell rdl',
+      'dumbbell rdls',
+      'dumbell rdl',
+      'db rdl',
+      'dumbbell romanian deadlift',
+      'dumbbell romeinse deadlift',
+    ],
+  },
+  {
     // Hexbar/trapbar: rechtop staand met de stang naast het lichaam, dus meer knie-buiging
     // en quads dan een gewone deadlift. Traps vallen in deze app onder 'back' (net als Shrugs).
     id: 'hexbar-deadlift',
