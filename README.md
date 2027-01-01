@@ -27,3 +27,7 @@ npm run build
 ## Toevoegen aan je beginscherm (mobiel)
 
 Open de app in de browser op je telefoon en kies "Toevoegen aan beginscherm" (Chrome/Safari) om hem als app-icoon te gebruiken.
+
+## Leesapp: De Gouden Ganzenveer
+
+In `public/leesapp/` staat een losse oefenapp voor begrijpend lezen (groep 5), zonder bouwstap of afhankelijkheden. Na een deploy naar GitHub Pages staat die op `/Fitness/leesapp/`. Teksten en vragen staan in `content.js`, tekeningen in `art.js`, de spelregels in `app.js`. Onderbouwing en bronnen staan in de app onder "Voor ouders".
